@@ -27,6 +27,8 @@ app.use(cors({
   },
   credentials: true
 }));
+app.use(express.json());
+app.use(express.urlencoded({ extended: true }));
 
 app.get("/health", (req, res) => {
   res.json({ ok: true, service: "healthcare-appointment-manager" });
