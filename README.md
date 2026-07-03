@@ -53,7 +53,7 @@ healthcare-appointment-manager/
 ### Step 1: Clone and install
 
 ```bash
-git clone https://github.com/your-username/healthcare-appointment-manager.git
+git clone https://github.com/kavya1342/healthcare-appointment-manager.git
 cd healthcare-appointment-manager
 ```
 
@@ -413,11 +413,13 @@ Before submitting:
 - Add hosted application URL in this README.
 - Test login, doctor creation, booking, leave conflict, doctor completion, and reminders.
 
-## 11. Hosted URL
+## 11. Hosted Application
 
-Add your deployed link here:
+### Frontend
+https://healthcare-appointment-manager-ten.vercel.app
 
-```txt
-Frontend: https://your-app.vercel.app
-Backend: https://your-api.onrender.com
-```
+### Backend
+https://healthcare-appointment-manager-backend.onrender.com
+
+### GitHub Repository
+https://github.com/kavya1342/healthcare-appointment-manager
